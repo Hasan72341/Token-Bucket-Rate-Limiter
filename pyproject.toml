@@ -1,0 +1,13 @@
+[project]
+name = "rate-limiter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.125.0",
+    "pytest>=9.0.2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
